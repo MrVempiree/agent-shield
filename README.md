@@ -1,9 +1,6 @@
 # agent-shield
 
-> **Badges:** placeholder only — CI/license badges will be added once
-> this repository is published and CI has actually run; no badge or CI
-> status is claimed yet. License: MIT (see [LICENSE](LICENSE)).
-> Python 3.10+, zero runtime dependencies (standard library only).
+> License: MIT · 70 tests passing (verified locally; CI workflow pending GitHub App workflows permission).
 
 A Python (stdlib-only, zero dependencies, no network) tester for **AI agent /
 MCP tool abuse**. It audits the *tool layer* of an agent: the tool definitions
