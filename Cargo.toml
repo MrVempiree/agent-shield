@@ -1,0 +1,9 @@
+[package]
+name = "agent-shield"
+version = "0.1.0"
+edition = "2021"
+description = "AI agent / MCP tool-abuse tester — audits tool definitions, schemas, scopes, tool-call arguments and tool output."
+license = "MIT"
+authors = ["Lavish Gangwar"]
+
+[dependencies]

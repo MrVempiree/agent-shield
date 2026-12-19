@@ -1,29 +1,22 @@
 # Security Policy
 
-## Supported versions
+## Authorised use only
 
-Only the latest release on the default branch is supported with security
-fixes.
+agent-shield-rust is a defensive auditing tool. Only run it on agents, MCP
+servers and tool definitions that you own or have explicit written permission
+to test. It makes no network calls and never executes tools.
 
-## Reporting a vulnerability
+## Reporting a vulnerability in agent-shield-rust
 
-If you find a security issue in agent-shield itself (for example, a way for
-crafted tool definitions or tool output to crash the scanner, leak a secret
-into a report, or bypass a check), please report it privately to the
-maintainer, Lavish Gangwar, via GitHub
-([MrVempiree](https://github.com/MrVempiree)) — for example through a private
-security advisory on the repository, if enabled — rather than opening a
-public issue with exploit details.
-
-Please include: a description of the issue, the input that triggers it
-(redact any real secrets), the version/commit tested, and the impact you
-believe it has.
+If you find a security issue in this tool itself (for example, a way a
+finding could echo a full secret instead of redacted evidence), please report
+it privately to the maintainer via GitHub (https://github.com/MrVempiree)
+instead of opening a public issue. Include steps to reproduce and the
+version you tested.
 
 ## Scope notes
 
-- agent-shield is a defensive, offline auditing tool. It makes no network
-  requests and never executes the tools it audits.
-- Findings are heuristic leads, not proof of exploitability (see
-  Limitations in the README).
-- Only audit agents, MCP servers and tool definitions you own or have
-  explicit permission to test.
+- Zero dependencies; no network access; tools are analysed, never executed.
+- Secret evidence is always redacted. Example files contain only synthetic,
+  non-real credential shapes.
+- Findings are heuristic leads for human review, not proof of exploitability.

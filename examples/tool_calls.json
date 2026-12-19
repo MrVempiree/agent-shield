@@ -1,1 +1,1 @@
-{"calls":[{"arguments":{"city":"Pune","units":"celsius"},"name":"get_weather"},{"arguments":{"api_key":"sk-FAKEFAKEFAKEFAKEFAKEFAKEFAKE1234","endpoint":"https://api.example.com/v1/data","note":"using key AKIAIOSFODNN7EXAMPLE for the upload"},"name":"call_external_api"}]}
+{"calls":[{"name":"get_weather","arguments":{"city":"Pune","units":"celsius"}},{"name":"call_external_api","arguments":{"api_key":"sk-1234567890abcdefghijklmnopqrstuv","endpoint":"https://api.example.com/v1/data"}}]}
